@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz 1 Mês ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            color: #4a4a4a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #particles-js {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 650px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            animation: fadeIn 1.5s ease;
+        }
+
+        h1 {
+            font-size: 36px;
+            color: #ff4d6d;
+            margin-bottom: 20px;
+            animation: slideDown 1.5s ease;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            animation: fadeInText 2s ease;
+        }
+
+        .heart {
+            font-size: 40px;
+            color: #ff4d6d;
+            animation: heartbeat 1.5s infinite;
+            margin-top: 20px;
+        }
+
+        @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+        @keyframes fadeInText { from {opacity: 0;} to {opacity: 1;} }
+        @keyframes slideDown { from {transform: translateY(-30px); opacity: 0;} to {transform: translateY(0); opacity: 1;} }
+        @keyframes heartbeat { 0%, 100% {transform: scale(1);} 50% {transform: scale(1.2);} }
+    </style>
+</head>
+<body>
+
+    <div id="particles-js"></div>
+
+    <div class="card">
+        <h1>Feliz 1 Mês ❤️</h1>
+        <p>
+            Meu amor, hoje completamos 1 mês juntos, e mesmo que pareça pouco, já virou algo enorme aqui dentro. 
+            Você trouxe leveza, carinho e uma sensação boa de estar exatamente onde eu devia estar.
+            <br><br>
+            Eu adoro o seu sorriso, a sua voz, suas manias e a paz que você me traz. Obrigado por cada conversa e cada momento 
+            que deixa meus dias mais felizes.
+            <br><br>
+            Que este seja só o começo de algo muito lindo entre nós.  
+            Você é especial para mim. ❤️
+        </p>
+        <div class="heart">💗</div>
+    </div>
+
+    <!-- Importa a lib de partículas -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+    <!-- Configuração das partículas -->
+    <script>
+        particlesJS("particles-js", {
+            "particles": {
+                "number": {"value": 80},
+                "color": {"value": "#ff7a8a"},
+                "shape": {"type": "circle"},
+                "opacity": {"value": 0.6},
+                "size": {"value": 4},
+                "line_linked": {"enable": false},
+                "move": {"speed": 1.5}
+            }
+        });
+    </script>
+</body>
+</html>
